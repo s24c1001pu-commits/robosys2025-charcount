@@ -1,4 +1,4 @@
-# robosys2025
+# # robosys2025-charcount
 
 このソフトウェアパッケージは、**GNU GPL 3.0（GNU General Public License version 3）** の下で配布されます。  
 再頒布および改変が許可されていますが、GPL 3.0 の条項に従う必要があります。
